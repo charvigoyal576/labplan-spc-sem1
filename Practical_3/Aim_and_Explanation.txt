@@ -1,0 +1,12 @@
+PRACTICAL NO. 3
+
+AIM:
+Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+CONCEPT USED (EXPLANATION):
+-    Preprocessor directives (#include, #define, #ifdef, #endif) are processed before compilation.
+- Object-like macros (#define PI 3.14159) create constants; function-like macros (#define SQUARE(x) ((x) * (x))) are replaced by text.
+- Comments (// and /* */) are removed by the preprocessor, so commented code is not compiled or executed; // inside a string is not a comment.
+
+FILES IN THIS FOLDER:
+- Practical_3.c

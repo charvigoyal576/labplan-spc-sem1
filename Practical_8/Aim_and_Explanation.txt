@@ -1,0 +1,12 @@
+PRACTICAL NO. 8
+
+AIM:
+Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+CONCEPT USED (EXPLANATION):
+- Ternary (conditional) operator: condition ? value_if_true : value_if_false; nested to compare three numbers.
+- Type casting: explicit conversion using (type) expression, e.g. (float)i / j avoids integer division.
+- A char holds the ASCII code of a character, so it can be cast to int and back (65 is A).
+
+FILES IN THIS FOLDER:
+- Practical_8.c

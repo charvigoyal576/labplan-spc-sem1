@@ -1,0 +1,11 @@
+PRACTICAL NO. 24
+
+AIM:
+Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+
+CONCEPT USED (EXPLANATION):
+- Matrices A (r1 x c1) and B (r2 x c2) can be multiplied only if c1 = r2; the product has r1 rows and c2 columns.
+- Three nested loops: C[i][j] = sum of A[i][k] * B[k][j] for k = 0 to c1 - 1.
+
+FILES IN THIS FOLDER:
+- Practical_24.c

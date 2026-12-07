@@ -1,0 +1,16 @@
+PRACTICAL NO. 16
+
+AIM:
+Write a program to print the following patterns: (a) a left-aligned triangle of stars with 6 rows, (b) a right-aligned triangle of stars with 6 rows.
+
+CONCEPT USED (EXPLANATION):
+- Nested for loops: the outer loop controls the rows and the inner loop controls the columns (stars or spaces) in each row.
+- For the right-aligned pattern, (6 - i) leading spaces are printed before the i stars of row i.
+
+PROGRAMS:
+(a) Left-aligned pattern  ->  Practical_16_a.c
+(b) Right-aligned pattern  ->  Practical_16_b.c
+
+FILES IN THIS FOLDER:
+- Practical_16_a.c
+- Practical_16_b.c

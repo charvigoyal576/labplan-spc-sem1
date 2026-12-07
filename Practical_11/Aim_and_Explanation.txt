@@ -1,0 +1,11 @@
+PRACTICAL NO. 11
+
+AIM:
+Create a program using while loop to print the sum of first n natural numbers.
+
+CONCEPT USED (EXPLANATION):
+- while loop: the condition is checked before every iteration; the loop stops when it becomes false.
+- Accumulator variable (sum) and loop counter (i) updated inside the loop.
+
+FILES IN THIS FOLDER:
+- Practical_11.c

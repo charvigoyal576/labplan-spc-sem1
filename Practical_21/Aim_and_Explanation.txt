@@ -1,0 +1,13 @@
+PRACTICAL NO. 21
+
+AIM:
+Experiment with auto, static, register, and extern variables.
+
+CONCEPT USED (EXPLANATION):
+- auto: default storage class of local variables; created on every call of the function and destroyed on exit.
+- static: local variable that keeps its value between function calls.
+- register: asks the compiler to keep the variable in a CPU register (the address-of operator & cannot be used on it).
+- extern: declares a global variable that is defined elsewhere (here, later in the same file; it can also be in another file).
+
+FILES IN THIS FOLDER:
+- Practical_21.c

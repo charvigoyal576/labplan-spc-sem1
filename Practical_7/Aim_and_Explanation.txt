@@ -1,0 +1,12 @@
+PRACTICAL NO. 7
+
+AIM:
+Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+
+CONCEPT USED (EXPLANATION):
+- Arithmetic (+ - * / %), relational (== != > < >= <=) and logical (&& || !) operators; true is 1 and false is 0.
+- Assignment operators (= += -= *= /= %=) and increment/decrement (prefix ++i and postfix i++).
+- Bitwise operators: & (AND), | (OR), ^ (XOR), ~ (NOT), << (left shift) and >> (right shift).
+
+FILES IN THIS FOLDER:
+- Practical_7.c

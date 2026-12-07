@@ -1,0 +1,11 @@
+PRACTICAL NO. 12
+
+AIM:
+Create a program to check a number is Armstrong or not using for loop.
+
+CONCEPT USED (EXPLANATION):
+- Armstrong number: sum of its digits, each raised to the power of the number of digits, equals the number (e.g. 153 = 1^3 + 5^3 + 3^3).
+- for loop (initialisation; condition; update), nested for loop for the power, and the % and / operators to extract digits.
+
+FILES IN THIS FOLDER:
+- Practical_12.c

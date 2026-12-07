@@ -1,0 +1,11 @@
+PRACTICAL NO. 13
+
+AIM:
+Create a program to count the digits in a number and then print the reverse of the number also.
+
+CONCEPT USED (EXPLANATION):
+- Extract the last digit with n % 10 and remove it with n / 10.
+- Build the reverse using reverse = reverse * 10 + digit; leading zeros of the reverse are dropped (1200 gives 21).
+
+FILES IN THIS FOLDER:
+- Practical_13.c

@@ -1,0 +1,11 @@
+PRACTICAL NO. 19
+
+AIM:
+Write program to Display Prime Numbers Between Intervals Using Function.
+
+CONCEPT USED (EXPLANATION):
+- A user-defined function has a return type, a name, parameters and a body; it is called from main().
+- isPrime(n) checks divisibility only up to the square root of n; printPrimes(low, high) calls it for every number in the interval.
+
+FILES IN THIS FOLDER:
+- Practical_19.c

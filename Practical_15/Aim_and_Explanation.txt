@@ -1,0 +1,17 @@
+PRACTICAL NO. 15
+
+AIM:
+Write the following programs using switch case statement: (i) To check that an input alphabet is vowel or consonant. (ii) To check whether a number is positive, negative or zero.
+
+CONCEPT USED (EXPLANATION):
+- switch-case: the value of the expression is matched with each case label; break prevents fall-through; default runs when no case matches.
+- Several case labels written together (a, e, i, o, u) share one block of statements.
+- tolower() and isalpha() from ctype.h make the check case-insensitive and reject non-alphabets; the expression (n > 0) - (n < 0) gives 1, -1 or 0 for the sign of a number.
+
+PROGRAMS:
+(i) Vowel or consonant  ->  Practical_15_i.c
+(ii) Positive, negative or zero  ->  Practical_15_ii.c
+
+FILES IN THIS FOLDER:
+- Practical_15_i.c
+- Practical_15_ii.c

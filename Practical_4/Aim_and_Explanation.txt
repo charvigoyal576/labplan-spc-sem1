@@ -1,0 +1,12 @@
+PRACTICAL NO. 4
+
+AIM:
+Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+CONCEPT USED (EXPLANATION):
+- Input with scanf(): %s for a string, %d for int and %f for float; & passes the variable address (not needed for a character array).
+- Formatted output with printf(): precision such as %.2f and escape sequences such as \n.
+- Arithmetic to find the total and average of marks.
+
+FILES IN THIS FOLDER:
+- Practical_4.c

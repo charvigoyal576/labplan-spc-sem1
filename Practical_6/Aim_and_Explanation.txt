@@ -1,0 +1,12 @@
+PRACTICAL NO. 6
+
+AIM:
+Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+CONCEPT USED (EXPLANATION):
+- Basic data types: char, int, float, double.
+- Type modifiers: short, long, signed and unsigned change the size or range of a type.
+- sizeof() returns the size in bytes (printed with %zu); sizes depend on the system. Integer division discards the fraction.
+
+FILES IN THIS FOLDER:
+- Practical_6.c

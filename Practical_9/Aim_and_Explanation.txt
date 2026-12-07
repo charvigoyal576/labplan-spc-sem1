@@ -1,0 +1,12 @@
+PRACTICAL NO. 9
+
+AIM:
+Write a program to evaluate each of the following equations. (i) V = u + at. (ii) S = ut + 1/2at². (iii) T = 2*a + √b + 9c. (iv) H = √(b² + p²).
+
+CONCEPT USED (EXPLANATION):
+- Evaluating formulas with arithmetic operators; operator precedence decides the order (multiplication before addition).
+- 1/2 must be written as 0.5 because 1/2 in C is integer division and gives 0.
+- sqrt() from <math.h> finds the square root; programs using math.h are linked with the -lm option.
+
+FILES IN THIS FOLDER:
+- Practical_9.c

@@ -1,0 +1,11 @@
+PRACTICAL NO. 14
+
+AIM:
+Implement a program to generate the Fibonacci series.
+
+CONCEPT USED (EXPLANATION):
+- Fibonacci series: each term is the sum of the previous two terms, starting from 0 and 1.
+- for loop with three variables (first, second, next) updated in every iteration.
+
+FILES IN THIS FOLDER:
+- Practical_14.c

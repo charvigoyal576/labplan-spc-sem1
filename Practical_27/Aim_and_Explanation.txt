@@ -1,0 +1,11 @@
+PRACTICAL NO. 27
+
+AIM:
+Create a program to add two distances in inch & feet using the concept of structures.
+
+CONCEPT USED (EXPLANATION):
+- A structure (struct Distance) groups feet and inch into one user-defined type; members are accessed with the dot operator.
+- While adding, 12 inches are converted into 1 foot (if the inch sum is 12 or more).
+
+FILES IN THIS FOLDER:
+- Practical_27.c

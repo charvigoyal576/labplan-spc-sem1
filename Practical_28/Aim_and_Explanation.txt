@@ -1,0 +1,11 @@
+PRACTICAL NO. 28
+
+AIM:
+Create a program to add two complex numbers using the concept of structures in C.
+
+CONCEPT USED (EXPLANATION):
+- struct Complex stores the real and imaginary parts of a complex number.
+- Sum of (a + bi) and (c + di) is (a + c) + (b + d)i; the sign of the imaginary part is handled while printing.
+
+FILES IN THIS FOLDER:
+- Practical_28.c

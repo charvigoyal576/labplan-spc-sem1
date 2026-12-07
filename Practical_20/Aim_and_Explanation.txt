@@ -1,0 +1,11 @@
+PRACTICAL NO. 20
+
+AIM:
+Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+CONCEPT USED (EXPLANATION):
+- Functions with return values (factorial, isPrime) and a function with no return value (swap).
+- Call by value copies the arguments, so swapping needs call by reference: the addresses are passed with & and received in pointers (int *a, int *b).
+
+FILES IN THIS FOLDER:
+- Practical_20.c

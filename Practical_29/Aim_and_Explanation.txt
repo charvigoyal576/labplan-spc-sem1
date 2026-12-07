@@ -1,0 +1,11 @@
+PRACTICAL NO. 29
+
+AIM:
+Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+CONCEPT USED (EXPLANATION):
+- Array of structure: struct Employee emp[5] stores the records of five employees.
+- Array within structure: the members name[30], dept[15] and pay[3] are arrays inside the structure.
+
+FILES IN THIS FOLDER:
+- Practical_29.c

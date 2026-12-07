@@ -1,0 +1,12 @@
+PRACTICAL NO. 5
+
+AIM:
+Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+
+CONCEPT USED (EXPLANATION):
+- Variables of type int, float and char; constants using #define and const.
+- Naming conventions: camelCase (studentAge), snake_case (total_marks), UPPER_CASE for constants; names cannot start with a digit or be keywords.
+- Scope: global (whole file), local (inside a function) and block scope (inside { }); a local variable hides a global one of the same name.
+
+FILES IN THIS FOLDER:
+- Practical_5.c

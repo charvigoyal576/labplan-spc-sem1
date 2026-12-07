@@ -1,0 +1,11 @@
+PRACTICAL NO. 23
+
+AIM:
+Practice: given an array of integers, find all duplicates in the array.
+
+CONCEPT USED (EXPLANATION):
+- Nested loops compare each element with the elements after it.
+- A visited[] array marks repeated elements so that each duplicate is reported only once, along with its count.
+
+FILES IN THIS FOLDER:
+- Practical_23.c

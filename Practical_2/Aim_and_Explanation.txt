@@ -1,0 +1,27 @@
+PRACTICAL NO. 2
+
+AIM:
+Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+
+CONCEPT USED (EXPLANATION):
+- Structure of a C program: header file (#include), main() function, statements ending with a semicolon.
+- Comments: single-line (//) and multi-line (/* */), ignored by the compiler.
+- printf() for output, escape sequence \n for a new line, and return 0 from main().
+- Compiling with GCC and running the executable.
+
+PROCEDURE / STEPS:
+Step 1: Write the program (hello.c)
+Step 2: Compile and run
+  gcc -Wall hello.c -o hello
+  ./hello
+Step 3: Experiment with main() and basic syntax
+  - main() with arguments: int main(int argc, char *argv[]) receives command-line arguments
+    (argc = count, argv = values).
+  - Removing the semicolon after printf() gives a compilation error.
+  - Changing the text inside printf() or removing \n changes only what is displayed.
+  gcc -Wall args.c -o args
+  ./args one two
+
+FILES IN THIS FOLDER:
+- Practical_2_a.c
+- Practical_2_b.c

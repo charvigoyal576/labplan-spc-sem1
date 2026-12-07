@@ -1,0 +1,19 @@
+PRACTICAL NO. 18
+
+AIM:
+Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+CONCEPT USED (EXPLANATION):
+- Fibonacci numbers: each number is the sum of the previous two (0, 1, 1, 2, 3, ...).
+- Sum of even numbers: loop starts at 2 and increases by 2 (i += 2) up to N.
+- break leaves the loop, continue skips the rest of the current iteration, and goto jumps to a labelled statement.
+
+PROGRAMS:
+(a) First 10 Fibonacci numbers  ->  Practical_18_a.c
+(b) Sum of even numbers till N  ->  Practical_18_b.c
+(c) break, continue and goto  ->  Practical_18_c.c
+
+FILES IN THIS FOLDER:
+- Practical_18_a.c
+- Practical_18_b.c
+- Practical_18_c.c

@@ -1,0 +1,11 @@
+PRACTICAL NO. 17
+
+AIM:
+Write the program to print the following pattern: a 6 x 6 table in which row i contains the multiples of i (1 2 3 4 5 6 / 2 4 6 8 10 12 / ... / 6 12 18 24 30 36).
+
+CONCEPT USED (EXPLANATION):
+- Nested for loops: element in row i and column j is i * j.
+- printf("%-4d") prints each number left-aligned in a field of width 4 so the columns line up.
+
+FILES IN THIS FOLDER:
+- Practical_17.c

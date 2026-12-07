@@ -1,0 +1,12 @@
+PRACTICAL NO. 30
+
+AIM:
+Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+CONCEPT USED (EXPLANATION):
+- String functions from <string.h>: strlen() gives the length, strcat() joins two strings, strcpy() copies a string and strcmp() compares two strings (0 if equal, negative if the first is smaller).
+- strrev() is not part of standard C (it is not available in GCC on Linux), so a user-defined reverse() function is used.
+- Menu driven program: do-while loop with a switch-case that repeats until the user chooses Exit.
+
+FILES IN THIS FOLDER:
+- Practical_30.c

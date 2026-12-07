@@ -1,0 +1,29 @@
+PRACTICAL NO. 1
+
+AIM:
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first “Hello, World!” program. Understand program structure, preprocessors, and compilation flow.
+
+CONCEPT USED (EXPLANATION):
+- Installing a C compiler (GCC with MinGW) and setting up an IDE (Code::Blocks).
+- Structure of a C program: preprocessor directive (#include), main() function, statements and return.
+- Compilation flow: source code (.c) → preprocessor → compiler → assembler (object file) → linker → executable.
+
+PROCEDURE / STEPS:
+Step 1: Install Code::Blocks
+  - Go to codeblocks.org and download the version with MinGW included (e.g. codeblocks-
+    20.03mingw-setup.exe).
+  - Run the installer, keep the default settings and make sure MinGW (it includes the GCC
+    compiler) is installed.
+Step 2: Set up Code::Blocks
+  - Launch Code::Blocks from the Start menu or desktop shortcut.
+  - Go to Settings > Compiler, select GNU GCC Compiler and click Set as default.
+Step 3: Write the Hello, World! program
+  - File > New > Project > Console application > Go. Select C as the language, enter a project
+     title (e.g. HelloWorld), choose a location and click Finish.
+  - Expand Sources in the Project pane, open main.c and write the following code:
+Step 4: Compile and run
+  - Click the Build and Run button (green arrow) or press F9; the output appears in the console
+     window.
+
+FILES IN THIS FOLDER:
+- Practical_1.c
